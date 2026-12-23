@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# 数据库文件
+data/chroma_db/
+
+# 日志文件
+*.log
+
+# 环境变量
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 压缩文件
+*.zip
+
+# 其他
+.DS_Store
+Thumbs.db
+%USERPROFILE%/
+content.txt
